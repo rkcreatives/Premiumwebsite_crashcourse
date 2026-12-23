@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atelier Noor | Dental practice in Jumeirah 1, Dubai</title>
+  <meta name="description" content="Atelier Noor is a small dental practice in Jumeirah 1, Dubai. Your first visit takes an hour and starts with a conversation in the lounge.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Arrow from the Figma button component -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="icon-arrow" viewBox="22 22 27 27">
+      <path fill="currentColor" d="M24.8487 45.8322L26.0201 47.0036L47.0035 26.0202L45.8322 24.8488L44.6608 23.6774L23.6774 44.6609L24.8487 45.8322ZM47.4887 24.8488C47.4887 23.9339 46.7471 23.1922 45.8322 23.1922L30.9229 23.1922C30.008 23.1922 29.2663 23.9339 29.2663 24.8488C29.2663 25.7637 30.008 26.5054 30.9229 26.5054L44.1756 26.5054L44.1756 39.7581C44.1756 40.673 44.9173 41.4147 45.8322 41.4147C46.7471 41.4147 47.4887 40.673 47.4887 39.7581L47.4887 24.8488Z"/>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ Header ============ -->
+  <header class="site-header">
+    <div class="container">
+      <div class="site-header__bar">
+        <a class="site-header__logo" href="#top">Atelier Noor</a>
+
+        <nav class="site-nav" id="site-nav" aria-label="Main">
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="#slow-appointment">The Slow Appointment</a></li>
+            <li><a class="site-nav__link" href="#treatments">Treatments</a></li>
+            <li><a class="site-nav__link" href="#team">Team</a></li>
+            <li><a class="site-nav__link" href="#practical">International patients</a></li>
+          </ul>
+        </nav>
+
+        <div class="site-header__actions">
+          <!-- Add the practice's WhatsApp number after wa.me/ -->
+          <a class="site-header__whatsapp" href="https://wa.me/?text=Hello%2C%20I%20have%20a%20question%20before%20I%20book%20a%20first%20visit.">WhatsApp</a>
+          <a class="btn btn--light btn--sm" href="#book">
+            <span class="btn__label">Book your first visit</span>
+            <span class="btn__arrow" aria-hidden="true"><svg><use href="#icon-arrow"/></svg></span>
+          </a>
+          <button class="site-header__toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ 1. Hero ============ -->
+    <section class="hero" id="top">
+      <div class="hero__media">
+        <img src="assets/img/hero-lounge-poster.webp" alt="A dentist sitting in the lounge, listening to a patient" width="1920" height="1072" loading="eager" fetchpriority="high">
+        <!-- Plays forward and then back, so the loop has no jump -->
+        <video class="hero__video" autoplay muted loop playsinline preload="auto" poster="assets/img/hero-lounge-poster.webp" aria-hidden="true" tabindex="-1">
+          <source src="assets/video/hero-lounge.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__kicker" data-hero-item>Dental practice in Jumeirah 1, Dubai</p>
+          <h1 class="hero__title" data-hero-title>
+            For people who don't like the dentist,
+            <span class="accent">starting in the lounge.</span>
+          </h1>
+          <div class="hero__actions" data-hero-item>
+            <a class="btn btn--light" href="#book">
+              <span class="btn__label">Book your first visit</span>
+              <span class="btn__arrow" aria-hidden="true"><svg><use href="#icon-arrow"/></svg></span>
+            </a>
+            <a class="text-link text-link--on-dark" href="https://wa.me/?text=Hello%2C%20I%20have%20a%20question%20before%20I%20book%20a%20first%20visit.">Ask a question on WhatsApp</a>
+          </div>
+        </div>
+
+        <p class="hero__intro" data-hero-item>Atelier Noor sees about 20 patients a day, so there is time to talk before anyone looks at your teeth. The dentist you meet on that first day stays with you until the final result.</p>
+
+        <dl class="hero__stats" data-hero-item>
+          <div class="hero__stat">
+            <dt class="hero__stat-value">4.9/5</dt>
+            <dd class="hero__stat-label">Based on 2948+ Google Reviews</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ 2. The facts behind the promise ============ -->
+    <section class="section section--join-next facts" id="facts">
+      <div class="container">
+        <div class="facts__top">
+          <div class="facts__text">
+            <div class="facts__heading">
+              <p class="eyebrow" data-reveal>Why we stay small</p>
+              <h2 class="h2" data-reveal>We plan about 20 patients a day, which is why <span class="accent accent--inline">nobody here is in a hurry.</span></h2>
+            </div>
+            <p class="facts__lead" data-reveal>Atelier Noor has six treatment rooms and a team of 14, and we keep it that size on purpose.</p>
+          </div>
+
+          <div class="facts__card" data-reveal="image">
+            <img src="assets/img/facts-treatment-room.webp" alt="A dentist and a patient talking in a treatment room" width="1000" height="1340" loading="lazy" decoding="async">
+            <p class="facts__figure" data-reveal data-reveal-delay="0.5"><span class="facts__number">20</span><span class="facts__unit">a day</span></p>
+            <p class="facts__card-text" data-reveal data-reveal-delay="0.5">The number of patients we plan in a day, in a practice with six treatment rooms.</p>
+          </div>
+        </div>
+
+        <ul class="facts__list" data-lines>
+          <li class="facts__item">
+            <h3 class="facts__item-title" data-reveal><span class="facts__index">[1]</span> About 20 patients a day</h3>
+            <p class="facts__item-text" data-reveal>A practice of our size could see many more. We choose not to, so every appointment has room to run its course.</p>
+          </li>
+          <li class="facts__item">
+            <h3 class="facts__item-title" data-reveal><span class="facts__index">[2]</span> One dentist from start to finish</h3>
+            <p class="facts__item-text" data-reveal>The dentist you meet at your first visit plans your treatment and carries it through to the final result. Nobody hands you over.</p>
+          </li>
+          <li class="facts__item">
+            <h3 class="facts__item-title" data-reveal><span class="facts__index">[3]</span> One coordinator on WhatsApp</h3>
+            <p class="facts__item-text" data-reveal>You get your own care coordinator, who answers your questions before and after every visit.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 3. The Slow Appointment ============ -->
+    <section class="section section--join-prev steps" id="slow-appointment">
+      <div class="container">
+        <header class="steps__header">
+          <p class="eyebrow" data-reveal>Your first visit</p>
+          <h2 class="h2" data-reveal>We call your first visit The Slow Appointment, <span class="accent">and this is how the hour goes.</span></h2>
+        </header>
+
+        <ol class="steps__list" data-steps>
+          <li class="steps__item is-active" data-step data-reveal>
+            <div class="steps__copy">
+              <h3 class="steps__title">You start in the lounge.</h3>
+              <p class="steps__text">For the first 20 minutes you sit with your dentist and talk about what brings you here and what worries you. There are no instruments in sight, and nothing smells like a clinic.</p>
+            </div>
+            <figure class="steps__media media"><img src="assets/img/step-lounge.webp" alt="A dentist and a patient talking over tea in the lounge" width="900" height="900" loading="lazy" decoding="async"></figure>
+            <span class="steps__number" aria-hidden="true">01</span>
+          </li>
+          <li class="steps__item" data-step data-reveal>
+            <div class="steps__copy">
+              <h3 class="steps__title">We look when you are ready.</h3>
+              <p class="steps__text">The examination comes next. You can wear noise-cancelling headphones, and if the chair itself is the problem, we talk through the sedation options first.</p>
+            </div>
+            <figure class="steps__media media"><img src="assets/img/step-examination.webp" alt="A patient wearing headphones during a gentle examination" width="900" height="900" loading="lazy" decoding="async"></figure>
+            <span class="steps__number" aria-hidden="true">02</span>
+          </li>
+          <li class="steps__item" data-step data-reveal>
+            <div class="steps__copy">
+              <h3 class="steps__title">You leave with a plan and a price.</h3>
+              <p class="steps__text">Before you go, you know what we found, which treatment is the smallest one that solves it, and what it costs, in writing. Whether you go ahead, and when, is up to you.</p>
+            </div>
+            <figure class="steps__media media"><img src="assets/img/step-plan.webp" alt="A dentist going through a written plan with a patient" width="900" height="900" loading="lazy" decoding="async"></figure>
+            <span class="steps__number" aria-hidden="true">03</span>
+          </li>
+        </ol>
+
+        <div class="steps__footer">
+          <p class="steps__price" data-reveal>A first visit costs AED 450, and we deduct that amount from your treatment if you go ahead.</p>
+          <a class="btn btn--navy btn--arrow-navy" href="#book" data-reveal>
+            <span class="btn__label">Book your first visit</span>
+            <span class="btn__arrow" aria-hidden="true"><svg><use href="#icon-arrow"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. Patient voices ============ -->
+    <section class="section voices" id="voices">
+      <div class="container">
+        <header class="voices__header">
+          <div class="voices__heading">
+            <p class="eyebrow eyebrow--on-dark" data-reveal>Testimonials</p>
+            <h2 class="h2" data-reveal>Patients describe their visit <span class="accent">in their own words.</span></h2>
+          </div>
+          <p class="voices__lead" data-reveal>Every sentence here was written by a patient and is shared with their written consent.</p>
+        </header>
+      </div>
+
+      <ul class="voices__track" data-voices-track tabindex="0" aria-label="Patient quotes">
+        <li class="voice-card" data-reveal>
+          <div class="voice-card__body">
+            <span class="voice-card__mark" aria-hidden="true">“</span>
+            <blockquote class="voice-card__quote">“Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.”</blockquote>
+            <p class="voice-card__name">Lorem, Ipsum</p>
+          </div>
+          <figure class="voice-card__media media" data-reveal="image"><img src="assets/img/voice-patient-1.webp" alt="Portrait of the patient" width="800" height="994" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="voice-card" data-reveal>
+          <div class="voice-card__body">
+            <span class="voice-card__mark" aria-hidden="true">“</span>
+            <blockquote class="voice-card__quote">“Ut enim ad minim veniam, quis nostrud exercitation ullamco.”</blockquote>
+            <p class="voice-card__name">Dolor, Amet</p>
+          </div>
+          <figure class="voice-card__media media" data-reveal="image"><img src="assets/img/voice-patient-2.webp" alt="Portrait of the patient" width="800" height="994" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="voice-card" data-reveal>
+          <div class="voice-card__body">
+            <span class="voice-card__mark" aria-hidden="true">“</span>
+            <blockquote class="voice-card__quote">“Duis aute irure dolor in reprehenderit in voluptate velit.”</blockquote>
+            <p class="voice-card__name">Tempor, Elit</p>
+          </div>
+          <figure class="voice-card__media media" data-reveal="image"><img src="assets/img/voice-patient-3.webp" alt="Portrait of the patient" width="800" height="994" loading="lazy" decoding="async"></figure>
+        </li>
+      </ul>
+
+      <div class="container">
+        <div class="voices__footer">
+          <p class="voices__trust" data-reveal>
+            Lorem on Google from ipsum dolor reviews
+            <a class="text-link text-link--on-dark" href="#">Read the reviews on Google</a>
+          </p>
+          <div class="voices__controls" data-reveal>
+            <button class="voices__arrow voices__arrow--prev" type="button" data-voices-prev aria-label="Previous quote"><svg aria-hidden="true"><use href="#icon-arrow"/></svg></button>
+            <button class="voices__arrow voices__arrow--next" type="button" data-voices-next aria-label="Next quote"><svg aria-hidden="true"><use href="#icon-arrow"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. Cost and the minimal option ============ -->
+    <section class="section cost" id="cost">
+      <div class="container">
+        <header class="cost__header">
+          <h2 class="h2" data-reveal>If whitening is enough, we will tell you that whitening is enough.</h2>
+          <p class="cost__lead" data-reveal>Before any treatment starts, you see a digital preview of the result, so you decide based on what you can see. We always show you the smallest option first, and the price you get in writing is the price you pay.</p>
+        </header>
+      </div>
+
+      <!-- The grey tray is wider than the text column, like the frame in section 8 -->
+      <div class="frame cost__cards" data-stack>
+        <article class="price-card">
+          <div class="price-card__main" data-reveal>
+            <h3 class="price-card__name">First visit</h3>
+            <p class="price-card__price">AED 450 <span class="price-card__unit">for 60 minutes</span></p>
+            <p class="price-card__text">We deduct this amount from your treatment if you go ahead.</p>
+            <a class="btn btn--navy btn--arrow-navy" href="#book">
+              <span class="btn__label">Book your first visit</span>
+              <span class="btn__arrow" aria-hidden="true"><svg><use href="#icon-arrow"/></svg></span>
+            </a>
+          </div>
+          <div class="price-card__detail" data-reveal>
+            <h4 class="price-card__detail-title">What the hour includes</h4>
+            <ul class="price-card__rows">
+              <li class="price-card__row">A 20-minute conversation in the lounge</li>
+              <li class="price-card__row">The examination, when you are ready</li>
+              <li class="price-card__row">A plan and a price, in writing</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="price-card">
+          <div class="price-card__main" data-reveal>
+            <h3 class="price-card__name">Smile makeovers</h3>
+            <p class="price-card__price">AED 1,850 <span class="price-card__unit">for whitening</span></p>
+            <p class="price-card__text">We start with the smallest change that gets you the smile you want.</p>
+            <a class="btn btn--taupe" href="#treatments">
+              <span class="btn__label">About smile makeovers</span>
+              <span class="btn__arrow" aria-hidden="true"><svg><use href="#icon-arrow"/></svg></span>
+            </a>
+          </div>
+          <div class="price-card__detail" data-reveal>
+            <h4 class="price-card__detail-title">Prices per treatment</h4>
+            <ul class="price-card__rows">
+              <li class="price-card__row"><span>Whitening</span><span>AED 1,850</span></li>
+              <li class="price-card__row"><span>Crowns</span><span>from AED 3,200</span></li>
+              <li class="price-card__row"><span>Veneers, per tooth</span><span>from AED 2,900</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="price-card price-card--feature">
+          <div class="price-card__main" data-reveal>
+            <h3 class="price-card__name">Implants</h3>
+            <p class="price-card__price">from AED 9,750 <span class="price-card__unit">for an implant with crown</span></p>
+            <p class="price-card__text">Dr. Marco Bellini plans and places your implant himself.</p>
+            <a class="btn btn--light btn--arrow-navy" href="#treatments">
+              <span class="btn__label">About implants</span>
+              <span class="btn__arrow" aria-hidden="true"><svg><use href="#icon-arrow"/></svg></span>
+            </a>
+          </div>
+          <div class="price-card__detail" data-reveal>
+            <h4 class="price-card__detail-title">What is included</h4>
+            <ul class="price-card__rows">
+              <li class="price-card__row">The implant, planned and placed by Dr. Bellini</li>
+              <li class="price-card__row">The crown on top, made in our own lab</li>
+              <li class="price-card__row">A fixed price in writing before we start</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 6. Treatments ============ -->
+    <section class="section treatments" id="treatments">
+      <div class="container">
+        <header class="treatments__header">
+          <h2 class="h2" data-highlight>Dr. Haddad plans your smile, Dr. Bellini places your implant, and our own ceramist makes the result.</h2>
+        </header>
+
+        <div class="treatments__body" data-tabs>
+          <div class="treatments__tabs" role="tablist" aria-label="Treatments">
+            <button class="treatments__tab" data-reveal type="button" role="tab" id="tab-smile" aria-controls="panel-smile" aria-selected="true">
+              <span class="treatments__tab-number">01</span>
+              <span class="treatments__tab-title">Smile makeovers</span>
+            </button>
+            <button class="treatments__tab" data-reveal type="button" role="tab" id="tab-implants" aria-controls="panel-implants" aria-selected="false" tabindex="-1">
+              <span class="treatments__tab-number">02</span>
+              <span class="treatments__tab-title">Implants</span>
+            </button>
+            <button class="treatments__tab" data-reveal type="button" role="tab" id="tab-slow" aria-controls="panel-slow" aria-selected="false" tabindex="-1">
+              <span class="treatments__tab-number">03</span>
+              <span class="treatments__tab-title">The Slow Appointment</span>
+            </button>
+          </div>
+
+          <div class="treatments__panels">
+            <div class="treatments__panel" role="tabpanel" id="panel-smile" aria-labelledby="tab-smile">
+              <figure class="treatments__media media"><img src="assets/img/treatment-smile-makeovers.webp" alt="A dentist showing a patient a preview of her smile on a tablet" width="1200" height="896" loading="lazy" decoding="async"></figure>
+              <p class="treatments__text">Whitening, crowns and veneers with Dr. Layla Haddad. We start with the smallest change that gets you the smile you want, and crowns and veneers are often ready on the same day.</p>
+              <a class="btn btn--navy" href="#">
+                <span class="btn__label">About smile makeovers</span>
+                <span class="btn__arrow" aria-hidden="true"><svg><use href="#icon-arrow"/></svg></span>
+              </a>
+            </div>
+            <div class="treatments__panel" role="tabpanel" id="panel-implants" aria-labelledby="tab-implants" hidden>
+              <figure class="treatments__media media"><img src="assets/img/treatment-implants-lab.webp" alt="The ceramist and a dentist looking at a crown at the lab workbench" width="1200" height="896" loading="lazy" decoding="async"></figure>
+              <p class="treatments__text">Dr. Marco Bellini plans and places your implant himself, and the crown that goes on top comes from our own lab.</p>
+              <a class="btn btn--navy" href="#">
+                <span class="btn__label">About implants</span>
+                <span class="btn__arrow" aria-hidden="true"><svg><use href="#icon-arrow"/></svg></span>
+              </a>
+            </div>
+            <div class="treatments__panel" role="tabpanel" id="panel-slow" aria-labelledby="tab-slow" hidden>
+              <figure class="treatments__media media"><img src="assets/img/treatment-slow-appointment.webp" alt="A dentist and a patient talking in the lounge" width="1400" height="782" loading="lazy" decoding="async"></figure>
+              <p class="treatments__text">If it has been years since your last visit, start here. You get one hour with one dentist, and no treatment until you have seen the plan and the price.</p>
+              <a class="btn btn--navy" href="#slow-appointment">
+                <span class="btn__label">About your first visit</span>
+                <span class="btn__arrow" aria-hidden="true"><svg><use href="#icon-arrow"/></svg></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. The founders ============ -->
+    <section class="section section--join-next founders" id="team">
+      <div class="container">
+        <div class="founders__bar" data-reveal>
+          <span>The founders</span>
+          <span>In Jumeirah since 2021</span>
+        </div>
+
+        <div class="founders__grid">
+          <div class="founders__lead">
+            <figure class="founders__portrait media" data-reveal="image">
+              <img src="assets/img/founder-layla-haddad.webp" alt="Portrait of Dr. Layla Haddad" width="1000" height="1340" loading="lazy" decoding="async">
+              <figcaption class="founders__caption">
+                <span class="founders__name">Dr. Layla Haddad</span>
+                <span class="founders__role">Prosthodontist</span>
+              </figcaption>
+            </figure>
+            <p class="founders__licence" data-reveal>DHA licence lorem ipsum</p>
+          </div>
+
+          <h2 class="h2 founders__title" data-highlight>Trained in London and Milan, and in Jumeirah since 2021 <span class="h2__muted">with a practice we keep small on purpose.</span></h2>
+
+          <figure class="founders__second media" data-reveal="image">
+            <img src="assets/img/founder-marco-bellini.webp" alt="Portrait of Dr. Marco Bellini" width="900" height="1206" loading="lazy" decoding="async">
+            <figcaption class="founders__caption">
+              <span class="founders__name">Dr. Marco Bellini</span>
+              <span class="founders__role">Implantologist</span>
+            </figcaption>
+          </figure>
+
+          <div class="founders__about">
+            <p class="founders__text" data-reveal>Dr. Layla Haddad is a prosthodontist, which means a specialist in crowns, veneers and rebuilding teeth, and she trained at Lorem Ipsum. Dr. Marco Bellini is an implantologist who trained at Dolor Sit Amet. They opened Atelier Noor together in 2021.</p>
+            <a class="btn btn--taupe" href="#" data-reveal>
+              <span class="btn__label">Meet the whole team</span>
+              <span class="btn__arrow" aria-hidden="true"><svg><use href="#icon-arrow"/></svg></span>
+            </a>
+          </div>
+
+          <div class="founders__languages" data-reveal>
+            <p class="founders__languages-figure">
+              <span class="founders__languages-number" data-count>5</span>
+              <span class="founders__languages-label">Languages the team speaks</span>
+            </p>
+            <p class="founders__languages-list">English, Arabic, Russian, French and Italian</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8. Fitting it into your life ============ -->
+    <section class="section section--join-prev section--join-next practical" id="practical">
+      <div class="frame practical__frame">
+        <header class="practical__header">
+          <p class="eyebrow" data-reveal>Fitting it into your life</p>
+          <h2 class="h2" data-reveal>Appointments run until 21:00, so your teeth do not have to wait for a quiet week at work.</h2>
+          <a class="btn btn--navy btn--on-tint" href="#book" data-reveal>
+            <span class="btn__label">Book your appointment</span>
+            <span class="btn__arrow" aria-hidden="true"><svg><use href="#icon-arrow"/></svg></span>
+          </a>
+        </header>
+
+        <ul class="practical__cards">
+          <li class="practical-card practical-card--photo media" data-reveal="image">
+            <img src="assets/img/practical-after-work.webp" alt="The entrance of the practice in the evening, with the lights on" width="1400" height="1046" loading="lazy" decoding="async">
+            <div class="practical-card__body" data-reveal data-reveal-delay="0.5">
+              <h3 class="practical-card__title">After work</h3>
+              <p class="practical-card__text">We are open <strong>until 21:00</strong> on lorem ipsum, and you find us at Lorem ipsum dolor in Jumeirah 1.</p>
+            </div>
+          </li>
+          <li class="practical-card practical-card--navy media" data-reveal="image">
+            <img src="assets/img/practical-private-entrance.webp" alt="A patient being welcomed at the private side entrance" width="1400" height="1046" loading="lazy" decoding="async">
+            <div class="practical-card__body practical-card__body--glass" data-reveal data-reveal-delay="0.5">
+              <h3 class="practical-card__title">In private</h3>
+              <p class="practical-card__text">If you prefer not to be seen, ask for one of our private suites, which have their own entrance.</p>
+            </div>
+          </li>
+          <li class="practical-card practical-card--taupe media" data-reveal="image">
+            <img src="assets/img/practical-video-call.webp" alt="A man on a video call at his laptop" width="1400" height="1046" loading="lazy" decoding="async">
+            <div class="practical-card__body practical-card__body--glass" data-reveal data-reveal-delay="0.5">
+              <h3 class="practical-card__title">From abroad</h3>
+              <p class="practical-card__text">We prepare your treatment plan by video call before you travel, and our concierge arranges your hotel and driver.</p>
+              <a class="text-link text-link--on-dark" href="#">For international patients</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 9. Final call to action ============ -->
+    <section class="section section--join-prev book" id="book">
+      <div class="container">
+        <div class="book__grid">
+          <div class="book__intro">
+            <h2 class="book__title" data-reveal>Twenty minutes in the lounge first, and the rest is up to you.</h2>
+            <p class="book__text" data-reveal>Choose a time that suits you, and Lorem Ipsum will confirm it on WhatsApp within lorem ipsum. If you would rather ask something first, send us a message.</p>
+          </div>
+
+          <div class="book__contact">
+            <div class="book__option" data-reveal>
+              <p class="book__label">Choose a time</p>
+              <a class="btn btn--navy" href="#">
+                <span class="btn__label">Book your first visit</span>
+                <span class="btn__arrow" aria-hidden="true"><svg><use href="#icon-arrow"/></svg></span>
+              </a>
+            </div>
+            <div class="book__option" data-reveal>
+              <p class="book__label">Or ask first</p>
+              <a class="book__link" href="https://wa.me/?text=Hello%2C%20I%20have%20a%20question%20before%20I%20book%20a%20first%20visit.">Ask a question on WhatsApp</a>
+            </div>
+            <div class="book__details" data-reveal>
+              <p class="book__label">Find us</p>
+              <ul class="book__details-list">
+                <li>Lorem ipsum dolor, Jumeirah 1, Dubai</li>
+                <li>Lorem ipsum dolor sit amet</li>
+                <li>Consectetur adipiscing</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- The photo sits half on the page and half on the footer colour -->
+      <div class="book__stage">
+        <div class="container">
+          <figure class="book__media media" data-reveal="image"><img src="assets/img/book-lounge.webp" alt="A dentist sitting in the lounge with tea on the table" width="2600" height="1104" loading="lazy" decoding="async"></figure>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <a class="site-footer__logo" href="#top" data-reveal>Atelier Noor</a>
+        <p class="site-footer__tagline" data-reveal>Dental practice in Jumeirah 1, Dubai</p>
+        <div class="site-footer__cta">
+          <p class="site-footer__question" data-reveal>If you would rather ask something first, send us a message.</p>
+          <a class="btn btn--light" href="https://wa.me/?text=Hello%2C%20I%20have%20a%20question%20before%20I%20book%20a%20first%20visit." data-reveal>
+            <span class="btn__label">Ask a question on WhatsApp</span>
+            <span class="btn__arrow" aria-hidden="true"><svg><use href="#icon-arrow"/></svg></span>
+          </a>
+        </div>
+      </div>
+
+      <div class="site-footer__links">
+        <p class="site-footer__heading site-footer__col--label" data-reveal>Links</p>
+        <a class="site-footer__back" href="#top" data-reveal>Back to top</a>
+        <div class="site-footer__col site-footer__col--sitemap" data-reveal>
+          <p class="site-footer__heading">Sitemap</p>
+          <ul>
+            <li><a href="#slow-appointment">The Slow Appointment</a></li>
+            <li><a href="#treatments">Smile makeovers</a></li>
+            <li><a href="#treatments">Implants</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#practical">International patients</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col site-footer__col--contact" data-reveal>
+          <p class="site-footer__heading">Contact</p>
+          <ul>
+            <li>Lorem ipsum dolor, Jumeirah 1, Dubai</li>
+            <li>Lorem ipsum dolor sit amet</li>
+            <li>Consectetur adipiscing</li>
+          </ul>
+        </div>
+        <div class="site-footer__col site-footer__col--practice" data-reveal>
+          <p class="site-footer__heading">Practice</p>
+          <ul>
+            <li><a href="#book">Book your first visit</a></li>
+            <li><a href="#">Privacy policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="site-footer__wordmark" aria-hidden="true" data-reveal><span>Atelier Noor</span></p>
+
+      <div class="site-footer__bottom" data-reveal>
+        <p>Atelier Noor. All rights reserved 2026.</p>
+        <p>DHA licence lorem ipsum</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Booking and WhatsApp stay within reach on mobile -->
+  <div class="mobile-bar" data-mobile-bar>
+    <a class="mobile-bar__book" href="#book">Book your first visit</a>
+    <a class="mobile-bar__whatsapp" href="https://wa.me/?text=Hello%2C%20I%20have%20a%20question%20before%20I%20book%20a%20first%20visit.">WhatsApp</a>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
